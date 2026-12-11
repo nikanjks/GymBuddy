@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#2563EB</color>
+    <color name="purple_700">#172554</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="gym_primary">#2563EB</color>
+    <color name="gym_dark">#172554</color>
+    <color name="gym_background">#F5F7FA</color>
+    <color name="gym_text">#334155</color>
+    <color name="gym_muted">#64748B</color>
+    <color name="gym_success">#16A34A</color>
+    <color name="gym_danger">#DC2626</color>
+</resources>

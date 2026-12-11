@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.apts.gymbuddy.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.apts.gymbuddy.ui.gallery.GalleryFragment"
+        android:label="Gym Classes"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.apts.gymbuddy.ui.slideshow.SlideshowFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_points"
+        android:name="com.apts.gymbuddy.ui.points.PointsHistoryFragment"
+        android:label="Points History"
+        tools:layout="@layout/fragment_points_history" />
+
+</navigation>

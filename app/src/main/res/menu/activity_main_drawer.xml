@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Gym Classes" />
+
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Dashboard" />
+
+        <item
+            android:id="@+id/nav_points"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="Points History" />
+
+    </group>
+
+    <item
+        android:title="Account">
+
+        <menu>
+
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Logout" />
+
+        </menu>
+
+    </item>
+
+</menu>

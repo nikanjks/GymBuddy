@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GymBuddy</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gym Classes</string>
+    <string name="menu_slideshow">Dashboard</string>
+    <string name="menu_points">Points History</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>
